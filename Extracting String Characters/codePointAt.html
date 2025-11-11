@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The codePointAt() Method</title>
+</head>
+
+<body>
+    <h1>JavaScript Strings</h1>
+    <h2>The codePointAt() Method</h2>
+    <p>codePointAt() returns the code point at a specified position in a string.</p>
+    <p>Get the code point at the first character:</p>
+    <p id="demo"></p>
+
+    <script>
+        let text = "HELLO WORLD";
+        let code = text.codePointAt(0);
+
+        document.getElementById("demo").innerHTML = code;
+
+        /*  
+        Some characters—like emoji or certain Asian scripts—are stored as two UTF-16 units (a surrogate pair). charCodeAt() only gives you the first half, while codePointAt() gives you the full picture.
+        */
+    </script>
+</body>
+
+</html>

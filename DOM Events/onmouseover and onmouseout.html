@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The onmouseover and onmouseout Events</title>
+</head>
+
+<body>
+    <h1>JavaScript HTML Events</h1>
+    <h2>The onmouseover Attribute</h2>
+
+    <div style="display: flex; gap: 20px;">
+        <div onmouseover="mOver(this)" onmouseout="mOut(this)"
+        style="background-color:#D94A38;width:120px;height:20px;padding:40px;">
+            Mouse Over Me
+        </div>
+
+        <div onmousedown="mDown(this)" onmouseup="mUp(this)"
+        style="background-color:#D94A38;width:90px;height:20px;padding:40px;">
+            Click Me
+        </div>
+    </div>
+
+    
+
+    <script>
+        function mOver(obj) {
+            obj.innerHTML = "Thank You"
+        }
+
+        function mOut(obj) {
+            obj.innerHTML = "Mouse Over Me"
+        }
+
+        function mDown(obj) {
+            obj.style.backgroundColor = "#1EC1F4";
+            obj.innerHTML = "Release Me"
+        }
+
+        function mUp(obj) {
+            obj.style.backgroundColor = "#D94A38";
+            obj.innerHTML = "Click Me"
+        }
+    </script>
+</body>
+
+</html>

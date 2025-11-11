@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Window Navigator</title>
+</head>
+
+<body>
+    <h1>The Navigator Object</h1><br>
+
+    <h2>The cookieEnabled Property</h2>
+    <p>The cookieEnabled property returns true if cookies are enabled:</p>
+    <p id="cken"></p>
+
+    <h2>The Browser Language</h2>
+    <p>The language property returns the browser's language:</p>
+    <p id="brwsrlang"></p>
+
+    <h2>Is the Browser Online?</h2>
+    <p>The onLine property returns true if the browser is online:</p>
+    <p id="brwsronline"></p>
+
+    <h2>Browser Application Name</h2>
+    <p>
+        The appName property is removed (deprecated) in the latest web standard.
+        Most browsers (Chrome, Edge, Firefox, Safari) returns Netscape as the appName:
+    </p>
+    <p id="brwsrappname"></p>
+
+    <h2>Browser Application Code Name</h2>
+    <p>The appCodeName property returns the code name of the browser.</p>
+    <p>
+        This property is removed (deprecated) in the latest web standard.
+        Most browsers (Chrome, Edge, Firefox, Safari) returns Mozilla as appCodeName.
+    </p>
+    <p id="brwsrcdename"></p>
+
+    <h2>Browser Engine</h2>
+    <p>The product property returns the product name of the browser engine:</p>
+    <p>
+        This property is removed (deprecated) in the latest web standard.
+        Most browsers returns <b>Gecko</b> as product name.
+    </p>
+    <p id="brwsrengne"></p>
+
+    <script>
+        document.getElementById("cken").innerHTML =
+            "navigator.cookieEnabled is " + navigator.cookieEnabled;
+
+        document.getElementById("brwsrlang").innerHTML =
+            "navigator.language is " + navigator.language;
+
+        document.getElementById("brwsronline").innerHTML =
+            "navigator.onLine is " + navigator.onLine;
+
+        document.getElementById("brwsrappname").innerHTML =
+            "navigator.appName is " + navigator.appName;
+
+        document.getElementById("brwsrcdename").innerHTML =
+            "navigator.appCodeName is " + navigator.appCodeName;
+
+        document.getElementById("brwsrengne").innerHTML =
+            "navigator.product is " + navigator.product;
+    </script>
+</body>
+
+</html>

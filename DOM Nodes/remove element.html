@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove and Element</title>
+</head>
+
+<body>
+    <h2>JavaScript HTML DOM</h2>
+    <h3>Remove an HTML Element.</h3>
+
+    <div>
+        <p id="p1">This is a paragraph.</p>
+        <p id="p2">This is another paragraph.</p>
+    </div>
+
+    <button onclick="removeParagraph()">Remove Element</button>
+
+    <script>
+        function removeParagraph() {
+            document.getElementById("p1").remove();
+            document.getElementById("p2").innerText = "Now this is all that's left.";
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h2>JavaScript HTML DOM</h2>
+    <p>Changing the HTML style:</p>
+
+    <p id="p1">Hello World!</p>
+    <p id="p2">Hello World!</p>
+
+    <script>
+        let toggled = false;
+
+        setInterval(function () {
+                const p2 = document.getElementById("p2");
+
+                if (toggled) {
+                    // Reset to initial style
+                    p2.style.color = "";
+                    p2.style.fontFamily = "";
+                    p2.style.fontSize = "";
+                } else {
+                    // Apply new style
+                    p2.style.color = "blue";
+                    p2.style.fontFamily = "Arial";
+                    p2.style.fontSize = "larger";
+                }
+
+                toggled = !toggled;
+            }, 1000
+        ); // toggles every 1 second
+    </script>
+
+</body>
+
+</html>

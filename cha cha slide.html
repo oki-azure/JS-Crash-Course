@@ -1,0 +1,44 @@
+<style>
+    body.cha-cha-slide {
+        animation: chaCha 2s ease-in-out;
+    }
+
+    @keyframes chaCha {
+        0% {
+            transform: translateX(0);
+        }
+
+        20% {
+            transform: translateX(-20px);
+        }
+
+        40% {
+            transform: translateX(20px);
+        }
+
+        60% {
+            transform: translateX(-20px);
+        }
+
+        80% {
+            transform: translateX(20px);
+        }
+
+        100% {
+            transform: translateX(0);
+        }
+    }
+</style>
+
+<script>
+    const icon = document.querySelector('#cha-cha-icon'); // Replace with actual selector
+
+    icon.addEventListener('click', () => {
+        document.body.classList.add('cha-cha-slide');
+
+        // Remove class after animation ends
+        setTimeout(() => {
+            document.body.classList.remove('cha-cha-slide');
+        }, 2000); // Match animation duration
+    });
+</script>

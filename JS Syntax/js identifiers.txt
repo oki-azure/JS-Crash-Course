@@ -1,0 +1,8 @@
+An identifier is the name you give to a variable.
+
+Rules for identifiers:
+
+1. Must start with a letter, _, or $
+2. Can contain digits after the first character
+3.Cannot be a reserved keyword (let, const, if, etc.)
+4. Are case-sensitive

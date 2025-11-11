@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Location</title>
+</head>
+
+<body>
+    <h2>JavaScript</h2>
+
+    <h3>The window.location object</h3>
+
+    <p id="demo"></p>
+
+    <script>
+        // href
+        document.getElementById("demo").innerHTML =
+            "The full URL of this page is:<br>" + window.location.href;
+
+        // hostname
+        document.getElementById("demo").innerHTML +=
+            "<br><br>The hostname of this page is:<br>" + window.location.hostname;
+
+        // pathname
+        document.getElementById("demo").innerHTML +=
+            "<br><br>The pathname of this page is:<br>" + window.location.pathname;
+
+        // protocol
+        document.getElementById("demo").innerHTML +=
+            "<br><br>The protocol of this page is:<br>" + window.location.protocol;
+        
+        // port
+        document.getElementById("demo").innerHTML +=
+            "<br><br>The port of this page is:<br>" + window.location.port;
+    </script>
+</body>
+
+</html>

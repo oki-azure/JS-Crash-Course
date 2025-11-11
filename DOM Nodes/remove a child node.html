@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove A Child Node</title>
+</head>
+
+<body>
+    <h1>JavaScript HTML DOM</h1>
+    <h2>Remove Child Element</h2><br>
+
+    <div id="div1">
+        <p id="p1">This is a paragraph.</p>
+        <p id="p2">This is another paragraph.</p>
+    </div>
+
+    <button onclick="removeParagraph()">Remove Element</button>
+
+    <script>
+        function removeParagraph() {
+            const parent = document.getElementById("div1");
+            const child = document.getElementById("p1");
+            parent.removeChild(child);
+            document.getElementById("p2").innerText = "Now, this is all that's left.";
+        }
+    </script>
+</body>
+
+</html>
+
+<!-- For browsers that does not support the remove() method, you have to find the parent node to remove an element: -->

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Cookies</title>
+</head>
+
+<script>
+    function setCookie(cname, cvalue, exdays) {
+        const d = new Date();
+        d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+        let expires = "expires=" + d.toUTCString();
+        document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+    }
+
+    function getCookie(cname) {
+        let name = cname + "=";
+        let decodedCookie = decodeURIComponent(document.cookie);
+        let ca = decodedCookie.split(';');
+        for (let i = 0; i < ca.length; i++) {
+            let c = ca[i];
+            while (c.charAt(0) == ' ') {
+                c = c.substring(1);
+            }
+            if (c.indexOf(name) == 0) {
+                return c.substring(name.length, c.length);
+            }
+        }
+        return "";
+    }
+
+    function checkCookie() {
+        let user = getCookie("username");
+        if (user != "") {
+            alert("Welcome again " + user);
+        } else {
+            user = prompt("Please enter your name:", "");
+            if (user != "" && user != null) {
+                setCookie("username", user, 30);
+            }
+        }
+    }
+
+    function displayCookies() {
+        var fname = getCookie("firstname");
+        if (fname == null) { fname = ""; }
+        if (fname != "") { fname = "firstname=" + fname; }
+        var lname = getCookie("lastname");
+        if (lname == null) { lname = ""; }
+        if (lname != "") { lname = "lastname=" + lname; }
+        var usrname = getCookie("username");
+        if (usrname == null) { usrname = ""; }
+        if (usrname != "") { usrname = "username=" + usrname; }
+        alert(fname + " " + lname + " " + usrname);
+    }
+</script>
+
+<body onload="checkCookie()">
+    <h1>JavaScript Cookies Example</h1>
+    <p>This page demonstrates how to use cookies in JavaScript.</p>
+
+    <button onclick="checkCookie()">Check Cookie</button>
+
+    <button onclick="setCookie('firstname', prompt('Enter firstname', ''), 30)">Create Cookie 1</button>
+
+    <button onclick="setCookie('lastname', prompt('Enter lastname', ''), 30)">Create Cookie 2</button>
+
+    <button onclick="displayCookies()">Display All Cookies</button>
+
+    <button onclick="document.cookie = 'username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;' ">Delete Cookie</button>
+
+    <button onclick="document.cookie = 'firstname=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;' ">Delete Cookie 1</button>
+
+    <button onclick="document.cookie = 'lastname=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;' ">Delete Cookie 2</button>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAX Request</title>
+</head>
+
+<body>
+    <h2>The XMLHttpRequest Object</h2>
+    <button type="button" onclick="loadDoc()">Request data</button>
+    <p id="demo"></p>
+
+    <script>
+        function loadDoc() {
+            const xhttp = new XMLHttpRequest();
+            xhttp.onload = function () {
+                document.getElementById("demo").innerHTML = this.responseText;
+            }
+            
+            /* // Using GET
+            //xhttp.open("GET", "http://localhost/demo_doc.asp");
+            xhttp.open("GET", "http://localhost/demo_get2.asp?fname=Henry&lname=Ford");
+            xhttp.send(); */
+
+            // Using POST
+            //xhttp.open("POST", "http://localhost/demo_doc.asp");
+            xhttp.open("POST", "http://localhost/demo_get2.asp?fname=Henry&lname=Ford");
+            xhttp.send();
+        }
+    </script>
+</body>
+
+</html>
+
+<!-- To POST data like an HTML form, add an HTTP header with setRequestHeader(). Specify the data you want to send in the send() method: 
+xhttp.open("POST", "ajax_test.asp");
+xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+xhttp.send("fname=Henry&lname=Ford"); -->

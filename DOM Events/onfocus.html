@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The onfocus Attribute</title>
+</head>
+
+<script>
+    function changeTextFieldColor(x) {
+        x.style.background = "yellow";
+    }
+</script>
+
+<body>
+    <h1>JavaScript HTML Events</h1>
+    <h2>The onfocus Attribute</h2>
+
+    Enter your name: <input type="text" onfocus="changeTextFieldColor(this)">
+
+    <p>When the input field gets focus, a function is triggered which changes the background-color.</p>
+</body>
+
+</html>

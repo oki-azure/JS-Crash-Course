@@ -1,0 +1,35 @@
+The demo_doc.asp file is located at C:\inetpub\wwwroot
+
+Because:
+
+The `python -m http.server` command starts a **basic static file server**, which means it only serves files **as-is**. It doesn’t process `.asp` files at all — it just sends them as plain text, which is why you're seeing the raw ASP code in your browser.
+
+---
+
+### 🧠 Why this happens:
+- Python’s HTTP server doesn’t understand ASP — it’s not a web server with scripting support.
+- It treats `.asp` like `.txt` or `.html`, so it just dumps the file contents.
+
+---
+
+### ✅ What you need instead:
+To run `.asp` files properly, you need a **server that supports classic ASP**, like:
+
+#### 1. **IIS (Internet Information Services)** — built into Windows
+- You’ve already enabled ASP — great.
+- Place your `.asp` file in:  
+  `C:\inetpub\wwwroot\`
+- Access it via:  
+  `http://localhost/demo_doc.asp`
+
+#### 2. **IIS Express** — lightweight version for devs
+- Comes with Visual Studio or can be installed separately
+- You can configure it to serve `.asp` files from any folder
+
+---
+
+### 🧪 Quick Test:
+1. Move your `.asp` file to `C:\inetpub\wwwroot\`
+2. Open a browser and go to:  
+   `http://localhost/demo_doc.asp`
+3. You should now see the **executed output**, not raw code

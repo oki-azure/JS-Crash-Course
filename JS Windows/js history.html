@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS History</title>
+</head>
+
+<script>
+    function goBack() {
+        window.history.back()
+    }
+
+    function goForward() {
+        window.history.forward()
+    }
+</script>
+
+<body>
+    <div style="display: flex; gap: 20px;">
+        <input type="button" value="Back" onclick="goBack()">
+        <input type="button" value="Forward" onclick="goForward()">
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Storage API</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+
+    <script>
+        localStorage.setItem("name", "John Doe");
+        document.getElementById("demo").innerHTML = localStorage.getItem("name");
+        localStorage.clear(); // clears the storage
+    </script>
+</body>
+
+</html>
+
+<!-- The localStorage object provides access to a local storage for a particular Web Site. It allows you to store, read, add, modify, and delete data items for that domain.
+
+The data is stored with no expiration date, and will not be deleted when the browser is closed.
+
+The data will be available for days, weeks, and years. -->

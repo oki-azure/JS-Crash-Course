@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The onmouseup and onmousedown Events</title>
+</head>
+
+<script>
+    function lighton() {
+        document.getElementById('myimage').src = "pic_bulbon.gif";
+    }
+    function lightoff() {
+        document.getElementById('myimage').src = "pic_bulboff.gif";
+    }
+</script>
+
+<body>
+    <h1>JavaScript HTML Events</h1>
+    <h2>The onmousedown Attribute</h2>
+
+    <img id="myimage" onmousedown="lighton()" onmouseup="lightoff()" src="pic_bulboff.gif" width="100" height="180" />
+
+    <p>Click mouse and hold down!</p>
+</body>
+
+</html>
